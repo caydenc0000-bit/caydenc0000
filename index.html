@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cheung Cho Lam | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Header / Hero Section -->
+  <header class="bg-slate-900 text-white py-16 px-6">
+    <div class="max-w-3xl mx-auto flex flex-col sm:flex-row items-center gap-8 text-center sm:text-left">
+      <!-- Circular Profile Photo Placeholder -->
+      <div class="shrink-0">
+        <img
+          src="profile.jpg"
+          alt="Cheung Cho Lam"
+          onerror="this.src='https://via.placeholder.com/150/1e293b/ffffff?text=CCL'"
+          class="w-32 h-32 rounded-full object-cover border-4 border-slate-700 shadow-md mx-auto sm:mx-0"
+        />
+      </div>
+
+      <!-- Name & Headline -->
+      <div>
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight">Cheung Cho Lam</h1>
+        <p class="mt-2 text-lg text-slate-300 font-medium">
+          Final-Year BBA (Accounting &amp; Finance) Student at The University of Hong Kong
+        </p>
+        <p class="mt-2 text-sm text-slate-400">
+          Empirical Corporate Governance &bull; Data Analytics in R &bull; Financial Analysis
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-3xl mx-auto px-6 py-12 space-y-12">
+
+    <!-- About Me Section -->
+    <section id="about" class="bg-white rounded-xl shadow-sm border border-slate-200 p-8">
+      <h2 class="text-xl font-bold text-slate-900 border-b border-slate-100 pb-3 mb-4">
+        About Me
+      </h2>
+      <p class="text-slate-600 leading-relaxed">
+        I am a final-year undergraduate pursuing a Bachelor of Business Administration in Accounting and Finance at The University of Hong Kong (HKU), with international exchange experience at the University of Surrey. My academic and professional interests sit at the intersection of corporate finance, empirical data analysis, and education.
+      </p>
+      <p class="text-slate-600 leading-relaxed mt-3">
+        Alongside my coursework, I work as a live sports statistician analyzing real-time match data and have experience in external audit and academic tutoring. I enjoy applying statistical tools like R to uncover data-driven insights in corporate governance and financial markets.
+      </p>
+    </section>
+
+    <!-- Featured Project Section -->
+    <section id="projects">
+      <h2 class="text-xl font-bold text-slate-900 mb-4 px-1">
+        Featured Project
+      </h2>
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-8 hover:border-slate-300 transition">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <span class="inline-block text-xs font-semibold uppercase tracking-wider text-slate-900 bg-slate-100 px-3 py-1 rounded-full w-fit">
+            ACCT 3112 Final Project
+          </span>
+          <span class="text-sm text-slate-500">R &bull; R Markdown &bull; WRDS</span>
+        </div>
+
+        <h3 class="text-2xl font-bold text-slate-900 mt-2">
+          Busy Independent Directors and Firm Outcomes
+        </h3>
+
+        <p class="text-slate-600 leading-relaxed mt-3">
+          An empirical corporate governance study investigating how board busyness—specifically independent directors holding multiple concurrent directorships—impacts corporate oversight, board effectiveness, and firm performance. Built using panel datasets from WRDS and analyzed in R.
+        </p>
+
+        <!-- Prominent GitHub Repository Button -->
+        <div class="mt-6">
+          <a
+            href="https://github.com/YOUR-USERNAME/YOUR-PROJECT-REPO"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-medium text-sm px-5 py-3 rounded-lg transition shadow-sm"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+            </svg>
+            View Project on GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white mt-12">
+    <div class="max-w-3xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <p>&copy; 2026 Cheung Cho Lam. All rights reserved.</p>
+      <div class="flex items-center gap-6">
+        <a
+          href="https://github.com/YOUR-USERNAME"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:text-slate-900 font-medium transition"
+        >
+          GitHub
+        </a>
+        <a
+          href="https://www.linkedin.com/in/YOUR-LINKEDIN"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:text-slate-900 font-medium transition"
+        >
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
